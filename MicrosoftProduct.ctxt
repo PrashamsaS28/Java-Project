@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=MicrosoftProduct
+comment1.params=ProductNo\ ProductName\ Price
+comment1.target=MicrosoftProduct(int,\ java.lang.String,\ int)
+comment10.params=
+comment10.target=void\ displayinfo()
+comment2.params=
+comment2.target=int\ getProductNo()
+comment3.params=newProductNo
+comment3.target=void\ setProductNo(int)
+comment4.params=
+comment4.target=java.lang.String\ getProductName()
+comment5.params=newProductName
+comment5.target=void\ setProductName(java.lang.String)
+comment6.params=
+comment6.target=java.lang.String\ getActivationKey()
+comment7.params=newActivationKey
+comment7.target=void\ setActivationKey(java.lang.String)
+comment8.params=
+comment8.target=int\ getPrice()
+comment9.params=newPrice
+comment9.target=void\ setPrice(int)
+numComments=11
